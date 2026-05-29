@@ -1,0 +1,17 @@
+# Compilations & fichiers temporaires
+*.o
+*.obj
+*.suo
+*.user
+*.pdb
+*.ilk
+.vs/
+.vscode/
+
+# Exécutables et bibliothèques
+*.exe
+*.dll
+*.zip
+
+# Répertoire de distribution portable
+CD_Portable/
